@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Salesforce Customer Support UI Enhancer — Chrome extension for Autodesk support agents. Knowledge copy, case tab validation, attachments, and optional ChatGPT email assist.">
+  <meta name="description" content="Salesforce Customer Support UI Enhancer — Chrome extension for Salesforce support agents. Knowledge copy, case tab validation, attachments, and optional ChatGPT email assist.">
   <title>Salesforce Customer Support UI Enhancer — Home</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -29,13 +29,13 @@
     <div class="grid-2">
       <section class="card">
         <h2>What it does</h2>
-        <p>Salesforce Customer Support UI Enhancer adds UI enhancements to Autodesk Salesforce Lightning and related Knowledge pages. It helps agents copy article content, validate case tabs, highlight attachments, and optionally draft emails with ChatGPT — without sending case data to the extension developer.</p>
-        <p class="meta">Current version: 2.0.5 · Category: Productivity · Publisher: DeskUpLift</p>
+        <p>Adds UI enhancements to Salesforce Lightning and Knowledge pages: copy article content, validate case tabs, highlight attachments, and optionally draft emails with ChatGPT. Case data is not sent to the extension developer.</p>
+        <p class="meta">Current version: 2.0.7 · Category: Productivity · Publisher: DeskUpLift</p>
       </section>
 
       <section class="card">
-        <h2>Employee access</h2>
-        <p>After install, sign in with your personal <code>@autodesk.com</code> work email. Generic shared mailboxes (for example <code>customersupport@autodesk.com</code>) are not accepted. Verification is stored locally in Chrome on your device.</p>
+        <h2>Sign in &amp; Pro</h2>
+        <p>After install, sign in with a magic link sent to your email. <strong>Free</strong> includes basic Knowledge and case copy. <strong>Pro</strong> (₹99/month via Razorpay) unlocks case tab colors, attachment highlight, contact copy, email tools, and Email AI.</p>
         <p><a class="btn" href="support.html">Get support</a></p>
       </section>
     </div>
@@ -43,35 +43,34 @@
     <section class="card">
       <h2>Features</h2>
       <ul class="feature-list">
-        <li><strong>Knowledge copy</strong> Copy buttons on Knowledge list rows — Solution, title, and No Public URL with row-type rules.</li>
-        <li><strong>Article tab copy</strong> Floating copy controls on Knowledge article console tabs.</li>
-        <li><strong>Case tab status</strong> Color-coded validation on primary case tabs (product/feature and attachments).</li>
-        <li><strong>Attachment highlighting</strong> Visual status when articles are attached to a case.</li>
-        <li><strong>Email composer tools</strong> Fixed font/size (Aa), From-address guard, optional GPT handoff to ChatGPT.</li>
-        <li><strong>Contact &amp; case copy</strong> Quick copy for phone, email, and case number fields.</li>
-        <li><strong>Settings</strong> Per-feature toggles and customization from the toolbar popup.</li>
+        <li><strong>Knowledge copy</strong> — Copy buttons on Knowledge list rows (Solution, title, No Public URL).</li>
+        <li><strong>Article tab copy</strong> — Floating copy controls on Knowledge article console tabs.</li>
+        <li><strong>Case tab status</strong> <span class="meta">(Pro)</span> — Color-coded validation on primary case tabs.</li>
+        <li><strong>Attachment highlighting</strong> <span class="meta">(Pro)</span> — Visual status when articles are attached.</li>
+        <li><strong>Email composer tools</strong> <span class="meta">(Pro)</span> — Font/size (Aa), From-address guard, optional GPT handoff.</li>
+        <li><strong>Contact &amp; case copy</strong> <span class="meta">(Pro)</span> — Quick copy for phone, email, and case number.</li>
+        <li><strong>Settings</strong> — Per-feature toggles from the toolbar popup.</li>
       </ul>
     </section>
 
     <section class="card">
-      <h2>Email AI (optional)</h2>
-      <p>When enabled, you can send <strong>selected email text only</strong> to ChatGPT in your own browser tab for rewriting. No OpenAI API keys are stored. You complete ChatGPT manually; returned text can be pasted back into Salesforce.</p>
+      <h2>Email AI (optional, Pro)</h2>
+      <p>Send <strong>selected email text only</strong> to ChatGPT in your browser for rewriting. No API keys are stored. You complete ChatGPT manually; returned text can be pasted back into Salesforce.</p>
     </section>
 
     <section class="card">
       <h2>Where it works</h2>
       <ul>
-        <li>Autodesk Salesforce Lightning (<code>autodesk.lightning.force.com</code>)</li>
+        <li>Salesforce Lightning (your configured org)</li>
         <li>Visualforce / Knowledge iframes inside Salesforce</li>
-        <li>Autodesk Knowledge (<code>help.autodesk.com</code>)</li>
-        <li>ChatGPT (<code>chatgpt.com</code>) when Email AI is used</li>
-        <li>Autodesk account pages for employee sign-in verification</li>
+        <li>Knowledge help pages linked from Salesforce</li>
+        <li>ChatGPT when Email AI is used</li>
       </ul>
     </section>
 
     <section class="card">
-      <h2>Distribution</h2>
-      <p>This extension is intended for <strong>Autodesk internal use</strong>, distributed via the Chrome Web Store (typically <strong>unlisted</strong>). Access remains gated by employee email verification even after install.</p>
+      <h2>Get the extension</h2>
+      <p>Available on the <strong>Chrome Web Store</strong> (public listing). Sign in from the extension popup after install.</p>
       <p>
         <a class="btn btn-secondary" href="privacy.html">Privacy</a>
         &nbsp;
@@ -81,7 +80,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>© DeskUpLift · <a href="https://deskuplift.com">deskuplift.com</a> · Salesforce Customer Support UI Enhancer · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></p>
+    <p>© DeskUpLift · Salesforce Customer Support UI Enhancer · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></p>
   </footer>
 </body>
 </html>
